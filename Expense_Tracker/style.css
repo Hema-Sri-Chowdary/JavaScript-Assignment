@@ -1,0 +1,31 @@
+
+body {
+    font-family: Arial;
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 15px;
+}
+
+input, select, button {
+    padding: 10px;
+    margin: 5px 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+li {
+    margin: 10px 0;
+}
+
+button {
+    cursor: pointer;
+}
+
+.delete {
+    background: red;
+    color: white;
+    border: none;
+}
